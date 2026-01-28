@@ -1,0 +1,4 @@
+Comienzo del texto estudiar Python
+Esta línea ha sido incluida desde el exterior 
+ siempre es una buena ocasión para estudiar Python
+ siempre es una buena ocasion para estudiar Python

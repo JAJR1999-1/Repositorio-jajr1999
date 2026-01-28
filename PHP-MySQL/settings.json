@@ -1,0 +1,17 @@
+{
+ "mssql.connectionGroups": [
+ {
+ "name": "ROOT",
+ "id": "5213190A-BE06-480D-B500-B9B27D0070F4"
+ } ],
+ "workbench.editorAssociations": {
+ "*.ods": "default"
+ },
+ "php.validate.executablePath": "C:\\wamp64\\bin\\php\\php8.3.14\\php.exe",
+    "php.executablePath": "C:\\wamp64\\bin\\php\\php8.3.14\\php.exe", 
+ "files.associations": {
+ "*.tpl": "html"
+ },
+ "php.debug.executablePath": "C:\\wamp64\\bin\\php\\php8.3.14\\php.exe",
+ "security.workspace.trust.untrustedFiles": "open"
+}
